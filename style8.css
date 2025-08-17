@@ -1,0 +1,42 @@
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+body
+{
+    background-image: url(ima.1);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.container {
+    background-color: rgb(165, 69, 255);
+    padding: 10px;
+    justify-content: center;
+    align-items: center;
+    margin: 30px;
+    margin-top: 50px;
+    border-radius: 10px;
+}
+
+li {
+    display: flexbox;
+    align-items: center;
+    padding: 4px;
+    justify-content: space-between;
+    margin: 5px;
+    border-radius: 5px;
+    background-color: #97afce;
+    color: rgb(0, 0, 0);
+
+    overflow-wrap: break-word;
+    word-wrap: break-word;
+}
+
+#two {
+    height: min-content;
+    margin-top: 12px;
+    border-radius: 5px;
+    background-color: #dee7f1;
+    color: rgb(0, 0, 0);
+}
